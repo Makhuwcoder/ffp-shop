@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/shop-admin.html", "destination": "https://www.onesport.fr/shop/shop-admin.html", "permanent": false },
+    { "source": "/ffp-accueil.html", "destination": "https://www.onesport.fr/football/", "permanent": false },
+    { "source": "/:path*", "destination": "https://www.onesport.fr/shop/", "permanent": false }
+  ]
+}
